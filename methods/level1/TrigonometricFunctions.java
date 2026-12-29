@@ -1,0 +1,19 @@
+import java.util.*;
+class TrigonometricFunctions
+{
+	public double[] calculateTrigonometricFunctions(double angle)
+	{
+		double rad=Math.toRadians(angle);
+		return new double[]{Math.sin(rad),Math.cos(rad),Math.tan(rad)};
+	}
+	public static void main(String[] args)
+	{
+		Scanner sc=new Scanner(System.in);
+		double angle=sc.nextDouble();
+		TrigonometricFunctions obj=new TrigonometricFunctions();
+		double[] res=obj.calculateTrigonometricFunctions(angle);
+		System.out.println("Sine: "+res[0]);
+		System.out.println("Cosine: "+res[1]);
+		System.out.println("Tangent: "+res[2]);
+	}
+}
