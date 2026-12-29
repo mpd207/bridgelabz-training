@@ -1,3 +1,5 @@
+package arrays.level2;
+
 import java.util.*;
 
 class LargestSecondLargestReworked

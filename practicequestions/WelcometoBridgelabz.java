@@ -1,3 +1,5 @@
+package practicequestions;
+
 class WelcometoBridgelabz
 {
     public static void main(String args[])

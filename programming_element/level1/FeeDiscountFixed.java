@@ -1,3 +1,5 @@
+package programming_element.level1;
+
 class FeeDiscountFixed 
 {
     public static void main(String args[]) 

@@ -1,4 +1,4 @@
-package com.capgemini.training.programmingelement;
+package programming_element.level2;
 import java.util.*;
 class TotalPurchasePrice {
     public static void main(String args[]) {

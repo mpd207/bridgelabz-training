@@ -1,3 +1,5 @@
+package control_flow.level2;
+
 import java.util.*;
 class FizzBuzzWhile
 {

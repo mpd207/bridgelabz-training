@@ -1,3 +1,5 @@
+package programming_element.level1;
+
 import java.util.*;
 class FeeDiscountInput {
     public static void main(String[] args) {

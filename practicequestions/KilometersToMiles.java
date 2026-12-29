@@ -1,3 +1,5 @@
+package practicequestions;
+
 import java.util.*;
 class KilometersToMiles {
     public static void main(String[] args) {

@@ -1,3 +1,5 @@
+package arrays.level1;
+
 import java.util.*;
 class FizzBuzz
 {
